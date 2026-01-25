@@ -1,0 +1,3 @@
+Welcome to the Banshee repository wiki! This is the first video game development of two new developers who are using this opportunity to learn more about coding practices, to develop a fun and niche video game, and to do something cool together.
+
+This video game is a top-down, 2D pixel game inspired by the novel _Armor_ by John Steakley. It claims no ownership over the _Armor_ copyright, as it is just intended to be a fun chance to learn.
