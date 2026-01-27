@@ -1,7 +1,7 @@
 # Overview
 Git greatly lends to configuration management. For this project, configuration management should align with project plans and workflow. Two primary types of branches will be used, main and development. Main will be the baseline branch for major releases. Development branches will be used to allow for working code development for a specific milestone, with smaller branches coming out from the development branch for feature developments and error fixing. It is greatly encourage to review the code from the feature branches before merging into the development branch. It is required to review the code from the development branch before it is merged into the main baseline branch. Feature branches can be deleted after merging a development branch into the main branch per developer discretion, but development branches should never be deleted even after merging in order to preserve project history.
 
-![Commits between main and development (figure out how to put the image in)](url)
+<img width="1127" height="276" alt="branchplan" src="https://github.com/user-attachments/assets/5a4657b7-1669-41a5-baac-eddb310904d1" />
 
 # Reviewing
 
