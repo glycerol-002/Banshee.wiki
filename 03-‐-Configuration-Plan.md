@@ -4,6 +4,15 @@ Git greatly lends to configuration management. For this project, configuration m
 <img width="1127" height="276" alt="branchplan" src="https://github.com/user-attachments/assets/5a4657b7-1669-41a5-baac-eddb310904d1" />
 
 # Reviewing
+Reviewing and testing code is necessary for producing a quality game. Code shall undergo a review cycle consisting of reviewing and testing prior to an approval to merge. Reviews should involve the developers inspecting the code and and difference reports of the changes that are going to be merged into a more primary branch, such as a development branch or the main branch. Before the review, the most recent commit of the more primary branch shall be pulled into the branch under review in order to ensure the changes are being reviewed with the most up-to-date context. The purpose of the review is to catch errors in the code and to make sure the coding style is of acceptable quality. In lieu of a written coding standard (i.e., style guide, standard, development plan), the decision of what level of style is considered quality is left to the developers.
+
+Testing the code involves executing the code under test and assessing the performance. Testing can happen at different levels. For example, a new function can be separated surrounding code and tested within its own context; however, the interfaces of that piece of code shall be tested even if the interfaces are simulated. The purpose of testing the interfaces for a separated function is to guarantee the interfaces are understood in order to guarantee integration with the rest of the code. When possible, code should be tested in its entirity so that all faults may be found.
+
+## Feature Branches
+Reviewing small feature branches is not required before merging them into the development branch, but it is encouraged. Testing is required before merging into the development branch to ensure the merge does not introduce faults into the development branch.
+
+## Development Branch and Main Branch
+Testing and Reviewing is required before merging a development branch into the main branch for baselining. The reviews and tests must show that no faults will be introduced into the main branch. In the event faults are found during the review cycle, both developers must document these faults and agree in moving forward in merging and baselining the code with the faults still present. The fault documentation should include the context of the test, the error codes, the locations of the faults, and the path to closure for each fault.
 
 # Tagging and Annotating
 ## Main Branch
